@@ -12,9 +12,12 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
-    # OS-aware behaviors (per-OS key bindings + runtime OS selection)
+    # OS-aware behaviors (per-OS key bindings + runtime OS selection).
+    # oskey compiles against ZMK's internal behavior APIs, so its revision must
+    # match the zmk revision above (v0.3). oskey `main` tracks zmk `main` and
+    # will not build here.
     - name: oskey
       remote: mentaldesk
-      revision: main
+      revision: v0.3.0
   self:
     path: config
