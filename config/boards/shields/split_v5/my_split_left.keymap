@@ -64,7 +64,7 @@
                  &kp U &kp S &kp I &kp N &kp G &kp SPACE
                  &kp T &kp H &kp E &kp SPACE
                  &kp N &kp E &kp W &kp SPACE
-                 &kp LS(K) &kp E &kp Y &kp LS(B) &kp O &kp A &kp R &kp D &kp SPACE
+                 &kp LS(K) &kp E &kp Y &kp LS(b) &kp O &kp A &kp R &kp D &kp SPACE
                  &kp CARET &kp CARET &kp LS(N0)>;
         };
     };
@@ -119,7 +119,7 @@
 
                 /* ── RIGHT SIDE ─────────────────────────────────────────────────────────── */
                 /* Row 0 */                        &kp F7    &kp F8    &kp F9    &kp F10   &kp F11   &kp F12   &trans    &ok_lock
-                /* Row 1 */                        &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans
+                /* Row 1 */                        &trans    &trans    &trans    &trans    &trans    &trans    &trans    &kp PRINTSCREEN
                 /* Row 2 */                        &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans
                 /* Row 3 */ &trans       &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans
                 /* Row 4 */ &trans       &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans
